@@ -1,4 +1,4 @@
-"use strict";
+Services"use strict";
 
 document.addEventListener("DOMContentLoaded", function () {
     // Get all dark-light switchers

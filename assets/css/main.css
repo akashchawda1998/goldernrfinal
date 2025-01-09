@@ -122,6 +122,10 @@ html {
 .btn-scroll-top {
   display:none!important;
 }
+.goldenrlogo{
+  width:40px;
+  margin-top:-20px;
+}
 /* Sections
      ========================================================================== */
 /**
@@ -14906,5 +14910,9 @@ height:50vh;
 }
 .py-90{
   padding: 15px auto 0px auto!important;
+}
+.goldenrlogo {
+  width: 17px;
+  margin-top: -9px;
 }
 }

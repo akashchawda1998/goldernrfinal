@@ -119,6 +119,9 @@ html {
 .section-team-1 p{
   text-align: justify;
 }
+.btn-scroll-top {
+  display:none!important;
+}
 /* Sections
      ========================================================================== */
 /**

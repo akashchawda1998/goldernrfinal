@@ -116,7 +116,9 @@ html {
   line-height: 1.15; /* 1 */
   -webkit-text-size-adjust: 100%; /* 2 */
 }
-
+.section-team-1 p{
+  text-align: justify;
+}
 /* Sections
      ========================================================================== */
 /**

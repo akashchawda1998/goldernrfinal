@@ -49,7 +49,7 @@
                                 <div class="col-lg-6 col-md-5 col-6" data-aos="fade-zoom-in" data-aos-delay="500">
                                     <h3 class="text-white opacity-50 fs-6 fw-black text-uppercase pb-3 pt-5 text-white">Contact Us</h3>
                                     <div class="d-flex flex-column align-items-start">
-                                        <a class="hover-effect text-white mb-2 fw-medium fs-6" href="#">Address : 164 Pawan Dham, Tulsinagar, Nipania , Indore</a>
+                                        <a class="hover-effect text-white mb-2 fw-medium fs-6" href="#">Address : Tulsinagar, Nipania , Indore</a>
                                         <a class="hover-effect text-white mb-2 fw-medium fs-6" href="#">Phone Nuumber : +91 8234052160</a>
                                         <a class="hover-effect text-white mb-2 fw-medium fs-6" href="#">Email Address : contact@golern.com</a>
 

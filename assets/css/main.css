@@ -1,4 +1,7 @@
-
+.footertop{
+    border-top: 2px solid #a0a0a0;
+    margin-top: 10px;
+}
 :root {
   --tc-body-font-family: Satoshi-Variable;
   --tc-heading-font-family: Satoshi-Variable;
